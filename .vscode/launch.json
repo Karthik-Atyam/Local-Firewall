@@ -1,0 +1,17 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "cppvsdbg",
+      "request": "launch",
+      "name": "Debug Rust Firewall Backend (Windows)",
+      "program": "${workspaceFolder}/backend/target/debug/local-firewall-backend.exe",
+      "args": [],
+      "stopAtEntry": false,
+      "cwd": "${workspaceFolder}/backend",
+      "environment": [],
+      "console": "integratedTerminal",
+      "preLaunchTask": "Run Rust Backend"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+[package]
+name = "local-firewall-backend"
+version = "0.1.0"
+edition = "2021"
+authors = ["Antigravity Developer <antigravity@google.com>"]
+description = "High-performance Local Firewall packet capture and rule enforcement engine in Rust"
+
+[dependencies]
+tokio = { version = "1.38", features = ["full"] }
+axum = { version = "0.7", features = ["ws"] }
+tower-http = { version = "0.5", features = ["cors", "trace"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+chrono = { version = "0.4", features = ["serde"] }
+sysinfo = "0.30"
+rand = "0.8"
+futures-util = "0.3"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter", "fmt"] }
+socket2 = "0.5"

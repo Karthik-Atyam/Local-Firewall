@@ -1,0 +1,10 @@
+{
+  "rust-analyzer.linkedProjects": [
+    "./backend/Cargo.toml"
+  ],
+  "typescript.tsdk": "frontend/node_modules/typescript/lib",
+  "editor.formatOnSave": true,
+  "files.associations": {
+    "*.css": "tailwindcss"
+  }
+}
